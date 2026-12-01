@@ -5,7 +5,7 @@ regions:
 
 filters:
   instance-state-name: running
-  tag:Name: roboshop_frontend
+  tag:Name: roboshop-frontend
 
 hostnames:
 - private-ip-address
@@ -13,3 +13,4 @@ hostnames:
 keyed_groups:
   - key: tags.Name
     separator: ''
+
