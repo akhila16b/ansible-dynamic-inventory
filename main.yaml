@@ -1,0 +1,12 @@
+- name: ping the server
+  hosts: roboshop-frontend
+  become: yes
+  
+  tasks:
+  - name: ping the server
+    ping:
+
+  - name: print Hi
+    debug:
+      msg: "Hi"
+      
