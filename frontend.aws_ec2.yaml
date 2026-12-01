@@ -4,8 +4,8 @@ regions:
   - us-east-1
 
 filters:
-  instance_state_name: running
-  ta:Name: roboshop-frontend
+  instance-state-name: running
+  tag:Name: roboshop-frontend
 
 hostnames:
 - private-ip-address
