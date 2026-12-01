@@ -1,7 +1,7 @@
 plugin: amazon.aws.aws_ec2
 
 regions:
-  - us-east-1
+- us-east-1
 
 filters:
   instance-state-name: running
@@ -13,4 +13,3 @@ hostnames:
 keyed_groups:
   - key: tags.Name
     separator: ''
-
